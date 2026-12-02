@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EvoSeed AI — Seeding Intelligence, Evolving Everything</title>
+  <meta name="description" content="EvoSeed AI is building a next-generation gene–protein–molecule super-aligned foundation model for life sciences: from a protein target to new drug molecules and the plan to make them." />
+  <meta property="og:title" content="EvoSeed AI — Seeding Intelligence, Evolving Everything" />
+  <meta property="og:description" content="A gene–protein–molecule super-aligned foundation model for life sciences." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="EvoSeed AI home">
+        <img src="assets/img/favicon.svg" alt="" width="32" height="32" />
+        <span class="brand-text">EvoSeed <b>AI</b></span>
+        <span class="brand-zh">智衍万物</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#vision" data-i18n="nav.vision">Vision</a>
+        <a href="#technology" data-i18n="nav.tech">Technology</a>
+        <a href="#research" data-i18n="nav.research">Research</a>
+        <a href="#products" data-i18n="nav.products">Products</a>
+        <a href="#platform" data-i18n="nav.platform">Platform</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+          <span data-lang="en">EN</span><span class="sep">/</span><span data-lang="zh">中文</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <canvas id="helix" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Life-science foundation models</p>
+        <h1 class="reveal" data-i18n="hero.title">Seeding intelligence.<br /><span class="grad">Evolving everything.</span></h1>
+        <p class="lead reveal" data-i18n="hero.lead">We are building a next-generation <strong>gene–protein–molecule super-aligned foundation model</strong>. Start from a protein target, co-design drug molecules together with how to make them, and for candidates suited to biomanufacturing, plan the cell factory that produces them.</p>
+        <div class="hero-cta reveal">
+          <a href="#technology" class="btn btn-primary" data-i18n="hero.cta1">Explore the technology</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Partner with us</a>
+        </div>
+        <ul class="pillars reveal">
+          <li><span class="dot"></span><span data-i18n="pill.1">All-modal</span></li>
+          <li><span class="dot"></span><span data-i18n="pill.2">Multi-scale</span></li>
+          <li><span class="dot"></span><span data-i18n="pill.3">Safe &amp; controllable</span></li>
+          <li><span class="dot"></span><span data-i18n="pill.4">Self-evolving</span></li>
+        </ul>
+      </div>
+      <a href="#vision" class="scroll-hint" aria-label="Scroll"><span></span></a>
+    </section>
+
+    <!-- ============ STATS STRIP ============ -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><b data-count="60" data-suffix="+">60+</b><span data-i18n="stat.1">researchers across AI &amp; life science</span></div>
+        <div class="stat reveal"><b data-count="200" data-suffix="+">200+</b><span data-i18n="stat.2">papers at top AI venues</span></div>
+        <div class="stat reveal"><b data-count="10" data-suffix="+">10+</b><span data-i18n="stat.3">papers in CNS journals &amp; sister journals</span></div>
+        <div class="stat reveal"><b data-count="20000" data-suffix="+">20,000+</b><span data-i18n="stat.4">Google Scholar citations</span></div>
+      </div>
+    </section>
+
+    <!-- ============ VISION ============ -->
+    <section class="section" id="vision">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="vision.eyebrow">Vision</p>
+          <h2 data-i18n="vision.title">From screening what exists to designing what doesn't</h2>
+          <p class="sub" data-i18n="vision.sub">Today's AI mostly ranks molecules someone already has. We want to widen the candidate space itself, and design the manufacturing route from the same model.</p>
+        </div>
+        <div class="compare">
+          <div class="compare-card muted reveal">
+            <span class="tag" data-i18n="vision.now.tag">Today</span>
+            <h3 data-i18n="vision.now.title">Virtual cells help screen</h3>
+            <p class="q" data-i18n="vision.now.q">“We already have these molecules. Which should we test first?”</p>
+            <div class="flow-mini"><span data-i18n="vision.now.f1">Existing candidates</span><i>→</i><span data-i18n="vision.now.f2">Screen &amp; rank</span></div>
+            <p data-i18n="vision.now.note">The search is bounded by the candidates you started with.</p>
+          </div>
+          <div class="compare-card hl reveal">
+            <span class="tag" data-i18n="vision.us.tag">EvoSeed AI</span>
+            <h3 data-i18n="vision.us.title">Generate candidates <em>and</em> the plan to make them</h3>
+            <p class="q" data-i18n="vision.us.q">“Here is the target. Propose new molecules, and how to produce them.”</p>
+            <div class="flow-mini"><span data-i18n="vision.us.f1">Target function</span><i>→</i><span data-i18n="vision.us.f2">New molecules + manufacturing route</span></div>
+            <ul class="checks">
+              <li data-i18n="vision.us.a1">Proposes new candidates beyond existing molecule libraries.</li>
+              <li data-i18n="vision.us.a2">Outputs molecules and manufacturing plans from one foundation model.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="milestones reveal">
+          <div class="ms">
+            <span class="ms-k" data-i18n="vision.ms1.k">First milestone</span>
+            <p data-i18n="vision.ms1.v">With the same lab budget, find more candidates that both hit the target and can actually be made, judged by wet-lab results.</p>
+          </div>
+          <div class="ms">
+            <span class="ms-k" data-i18n="vision.ms2.k">Long-term</span>
+            <p data-i18n="vision.ms2.v">Describe the function you need in plain language. Submit once, and receive a new molecule with its matching manufacturing plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNOLOGY ============ -->
+    <section class="section alt" id="technology">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="tech.eyebrow">Core technology</p>
+          <h2 data-i18n="tech.title">Gene–protein–molecule super-alignment</h2>
+          <p class="sub" data-i18n="tech.sub">One generative foundation model that reads genomes, proteins and small molecules in a shared space. Our first focus is drug discovery: given a protein target, design the molecule and the way to make it, together.</p>
+        </div>
+
+        <div class="pipeline reveal" aria-label="Pipeline">
+          <div class="pl-node in">
+            <span class="pl-k" data-i18n="pl.in.k">Input</span>
+            <b data-i18n="pl.in.v">Protein target<br />+ desired function</b>
+          </div>
+          <div class="pl-arrow"></div>
+          <div class="pl-node core">
+            <span class="pl-k" data-i18n="pl.core.k">Super-aligned generative foundation model</span>
+            <div class="tri"><span data-i18n="pl.gene">Gene</span><span data-i18n="pl.protein">Protein</span><span data-i18n="pl.mol">Molecule</span></div>
+          </div>
+          <div class="pl-arrow"></div>
+          <div class="pl-branch">
+            <div class="pl-node out">
+              <span class="pl-k" data-i18n="pl.o1.k">Design</span>
+              <b data-i18n="pl.o1.v">Candidate molecules + synthesis routes</b>
+            </div>
+            <div class="pl-node out">
+              <span class="pl-k" data-i18n="pl.o2.k">Manufacture</span>
+              <b data-i18n="pl.o2.v">Cell-factory plan for bio-manufacturable candidates</b>
+            </div>
+          </div>
+          <div class="pl-arrow"></div>
+          <div class="pl-node in">
+            <span class="pl-k" data-i18n="pl.wet.k">Validate</span>
+            <b data-i18n="pl.wet.v">Computational ranking, then wet-lab validation of samples</b>
+          </div>
+        </div>
+        <p class="loop-note reveal" data-i18n="pl.loop">↺ Wet-lab results flow back into training: a dry–wet closed loop that lets the model keep evolving.</p>
+
+        <div class="cards4">
+          <div class="card reveal">
+            <div class="card-from" data-i18n="t1.from">Fragmented modalities</div>
+            <h3 data-i18n="t1.to">All-modal</h3>
+            <p data-i18n="t1.p">Genes, proteins and molecules learned jointly instead of in separate, disconnected models.</p>
+          </div>
+          <div class="card reveal">
+            <div class="card-from" data-i18n="t2.from">Disconnected scales</div>
+            <h3 data-i18n="t2.to">Multi-scale</h3>
+            <p data-i18n="t2.p">From sequence to cell to function, so the design of a molecule and the cell that makes it stay consistent.</p>
+          </div>
+          <div class="card reveal">
+            <div class="card-from" data-i18n="t3.from">Fragile safety</div>
+            <h3 data-i18n="t3.to">Safe &amp; controllable</h3>
+            <p data-i18n="t3.p">Built-in auditing of model behaviour, grounded in our backdoor attack-and-defence research on genomic models.</p>
+          </div>
+          <div class="card reveal">
+            <div class="card-from" data-i18n="t4.from">Human-driven improvement</div>
+            <h3 data-i18n="t4.to">Self-evolving</h3>
+            <p data-i18n="t4.p">Data, evaluation, agents and even the training recipe improve themselves, with lab data closing the loop.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="res.eyebrow">Research</p>
+          <h2 data-i18n="res.title">Twelve results behind the foundation model</h2>
+          <p class="sub" data-i18n="res.sub">Six AI-for-Science advances for multi-modal, multi-scale, trustworthy life-science models, and six large-model advances for recursive self-evolution.</p>
+        </div>
+
+        <!-- Highlight: GenSyntax -->
+        <div class="feature reveal">
+          <div class="feature-text">
+            <span class="badge" data-i18n="gs.badge">Nature Methods · second-round review</span>
+            <h3 data-i18n="gs.title">GenSyntax: the first whole-genome foundation model for prokaryotes</h3>
+            <p data-i18n="gs.p">Across 4 task families and 8 metrics, GenSyntax ranks first on every one, ahead of entries from OpenAI, Arc Institute, NVIDIA and the University of Cambridge.</p>
+            <div class="kpis">
+              <div><b>8 / 8</b><span data-i18n="gs.k1">metrics ranked #1</span></div>
+              <div><b>~1/10</b><span data-i18n="gs.k2">of the pretraining tokens: our 1.3B model leads Evo 2 1B on three variant-prediction tasks</span></div>
+            </div>
+          </div>
+          <div class="feature-chart">
+            <div class="chart-tabs" role="tablist">
+              <button class="active" data-chart="order" data-i18n="gs.tab1">Genome fragment ordering</button>
+              <button data-chart="func" data-i18n="gs.tab2">Gene function annotation</button>
+            </div>
+            <div class="bars" id="bars"></div>
+            <p class="chart-note" id="chartNote" data-i18n="gs.note.order">Accuracy (%) ordering 5 fragments</p>
+          </div>
+        </div>
+
+        <h3 class="group-title reveal" data-i18n="res.g1">AI for Science</h3>
+        <div class="papers">
+          <article class="paper reveal"><span class="venue" data-i18n="p1.v">Nature Methods · in review</span><h4 data-i18n="p1.t">GenSyntax</h4><p data-i18n="p1.d">First prokaryotic whole-genome foundation model; #1 on all 8 metrics.</p></article>
+          <article class="paper reveal"><span class="venue" data-i18n="p2.v">Nature · under review</span><h4 data-i18n="p2.t">Backdoor attack &amp; defence for genomic models</h4><p data-i18n="p2.d">The first framework to detect hidden backdoors and audit abnormal behaviour in genomic foundation models.</p></article>
+          <article class="paper reveal"><span class="venue" data-i18n="p3.v">Nature Methods · submitted</span><h4 data-i18n="p3.t">Ageing-biology benchmark for single-cell models</h4><p data-i18n="p3.d">2.5M+ transcriptomes, 16 models, 5 tasks: the first benchmark for picking models to identify senescent cells.</p></article>
+          <article class="paper reveal"><span class="venue" data-i18n="p4.v">Nature Methods · in preparation</span><h4 data-i18n="p4.t">AIVC-Eval</h4><p data-i18n="p4.d">A virtual-cell evaluation platform: 42 models, 39 datasets and 6 task types compared under one standard.</p></article>
+          <article class="paper reveal"><span class="venue" data-i18n="p5.v">Nature Methods · in preparation</span><h4 data-i18n="p5.t">CellClaw</h4><p data-i18n="p5.d">A virtual-cell research agent, checked with 121 blind tests drawn from 77 published studies.</p></article>
+          <article class="paper reveal"><span class="venue" data-i18n="p6.v">Nature Methods · in preparation</span><h4 data-i18n="p6.t">Multi-modal human gut microbiome model</h4><p data-i18n="p6.d">200K+ standardized samples with bidirectional 16S ↔ KO generation; error 42% / 56% lower than the best baselines.</p></article>
+        </div>
+
+        <h3 class="group-title reveal" data-i18n="res.g2">Self-evolving large models</h3>
+        <div class="papers">
+          <article class="paper reveal"><span class="venue">ACL 2024</span><h4 data-i18n="q1.t">Instruction-data evolution</h4><p data-i18n="q1.d">Fine-tuning on ~1% of the data beats full-data training by 2.77 points in win rate.</p></article>
+          <article class="paper reveal"><span class="venue">ACL 2025</span><h4 data-i18n="q2.t">Multi-modal data evolution</h4><p data-i18n="q2.d">Leads Qwen-VL, VILA-1.5 and MMEvol on visual understanding (56.0% accuracy).</p></article>
+          <article class="paper reveal"><span class="venue">ACL 2024</span><h4 data-i18n="q3.t">Knowledge evolution</h4><p data-i18n="q3.d">“Forget first, then learn”: knowledge-update reliability nearly 17 points above MEMIT.</p></article>
+          <article class="paper reveal"><span class="venue">ACL 2025</span><h4 data-i18n="q4.t">Self-evolving evaluation</h4><p data-i18n="q4.d">76% fewer samples, 70% less time, and 0.91 correlation with human-preference rankings.</p></article>
+          <article class="paper reveal"><span class="venue">ACL 2025</span><h4 data-i18n="q5.t">Self-evolving agents</h4><p data-i18n="q5.d">AgentCourt reaches 73% on courtroom reasoning, ahead of ChatLaw and GPT-4o-mini.</p></article>
+          <article class="paper reveal"><span class="venue" data-i18n="q6.v">2026 preprint</span><h4 data-i18n="q6.t">Self-evolving training recipes</h4><p data-i18n="q6.d">EvoTrainer's automatically evolved recipe beats both Qwen's in-house manual recipe and a Microsoft joint-research recipe on software-engineering tests.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section alt" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="prod.eyebrow">What we build</p>
+          <h2 data-i18n="prod.title">One foundation model, three product lines</h2>
+          <p class="sub" data-i18n="prod.sub">Our first focus is joint R&amp;D with pharmaceutical companies, taking a protein target all the way to candidate molecule samples.</p>
+        </div>
+        <div class="products">
+          <div class="product reveal">
+            <div class="p-icon">⬡</div>
+            <h3 data-i18n="pr1.t">Molecule Generation</h3>
+            <p class="p-del" data-i18n="pr1.d">Candidate molecules and synthesis routes, proposed against your target.</p>
+            <p class="p-for" data-i18n="pr1.f">Innovative drugs · functional ingredients · new materials</p>
+          </div>
+          <div class="product reveal">
+            <div class="p-icon">⚗</div>
+            <h3 data-i18n="pr2.t">Molecule Manufacturing</h3>
+            <p class="p-del" data-i18n="pr2.d">Manufacturability validation and research-grade samples.</p>
+            <p class="p-for" data-i18n="pr2.f">Biomanufacturing · fermentation feedstocks · bio-based materials</p>
+          </div>
+          <div class="product reveal">
+            <div class="p-icon">◎</div>
+            <h3 data-i18n="pr3.t">Molecule Screening</h3>
+            <p class="p-del" data-i18n="pr3.d">Candidate prioritization with the experimental evidence behind it.</p>
+            <p class="p-for" data-i18n="pr3.f">Drug discovery · drug safety assessment · ingredient evaluation</p>
+          </div>
+        </div>
+        <div class="engage reveal">
+          <h3 data-i18n="eng.title">Ways to work with us</h3>
+          <div class="engage-grid">
+            <div><b data-i18n="eng1.t">Joint R&amp;D</b><span data-i18n="eng1.d">R&amp;D fee plus milestone payments</span></div>
+            <div><b data-i18n="eng2.t">Model API</b><span data-i18n="eng2.d">Usage-based, per-token pricing</span></div>
+            <div><b data-i18n="eng3.t">IP licensing</b><span data-i18n="eng3.d">Licensing of candidate molecules and manufacturing results</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORM ============ -->
+    <section class="section" id="platform">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="plat.eyebrow">Capabilities</p>
+          <h2 data-i18n="plat.title">Compute, data and an automated wet lab, end to end</h2>
+        </div>
+        <div class="why">
+          <div class="why-card reveal">
+            <h3 data-i18n="w1.t">Research depth</h3>
+            <ul class="mini-stats"><li><b>60+</b><span data-i18n="w1.a">researchers</span></li><li><b>200+</b><span data-i18n="w1.b">top-venue AI papers</span></li><li><b>10+</b><span data-i18n="w1.c">CNS-family papers</span></li></ul>
+          </div>
+          <div class="why-card reveal">
+            <h3 data-i18n="w2.t">Compute at scale</h3>
+            <ul class="mini-stats"><li><b>100+</b><span data-i18n="w2.a">GPUs for continuous training &amp; inference</span></li><li><b>128× A100</b><span data-i18n="w2.b">for concentrated pretraining runs of ~2 months each</span></li></ul>
+          </div>
+          <div class="why-card reveal">
+            <h3 data-i18n="w3.t">Proven training experience</h3>
+            <p data-i18n="w3.p">Whole-genome foundation model GenSyntax-8B, a multi-modal microbiome model, and LLM pretraining including the BritLLM series, TypewriterLM-7.24B and Qwen3-Coder series models.</p>
+          </div>
+          <div class="why-card reveal">
+            <h3 data-i18n="w4.t">High-quality private data</h3>
+            <p data-i18n="w4.p">Years of non-public research and experimental data, curated, annotated and quality-controlled by domain experts, ready for training and independent evaluation.</p>
+          </div>
+        </div>
+
+        <div class="facility reveal">
+          <div class="facility-text">
+            <span class="badge" data-i18n="fac.badge">Wet-lab backbone</span>
+            <h3 data-i18n="fac.title">Shenzhen full-chain synthetic biology innovation platform</h3>
+            <p data-i18n="fac.p">Based at the Institute of Synthetic Biology, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences: the world's first automated, standardized, high-throughput public research platform for synthetic biology. It lets us validate at high throughput first, then build our own key nodes and feed lab data back into the model.</p>
+          </div>
+          <div class="facility-grid">
+            <div><b>40</b><span data-i18n="fac.1">automated function islands</span></div>
+            <div><b>100+</b><span data-i18n="fac.2">standardized automated processes</span></div>
+            <div><b>~2 PB</b><span data-i18n="fac.3">experimental data per year</span></div>
+            <div><b>~1B</b><span data-i18n="fac.4">aggregated records from 100+ public databases</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA / CONTACT ============ -->
+    <section class="section cta" id="contact">
+      <div class="container cta-inner reveal">
+        <p class="eyebrow" data-i18n="cta.eyebrow">The ChatGPT moment for life science</p>
+        <h2 data-i18n="cta.title">Describe the function. Get the molecule, and the way to make it.</h2>
+        <div class="loop">
+          <span data-i18n="loop.1">Design molecules</span><i>→</i>
+          <span data-i18n="loop.2">Plan manufacturing</span><i>→</i>
+          <span data-i18n="loop.3">Validate samples</span><i>→</i>
+          <span data-i18n="loop.4">Feed results back</span>
+        </div>
+        <p class="sub" data-i18n="cta.sub">We work with pharmaceutical companies, research institutions and industry partners on molecule design, manufacturing and screening.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:hello@evoseed.ai" data-i18n="cta.btn">Get in touch</a>
+        <p class="contact-line"><span data-i18n="cta.contact">Business inquiries</span> · <a href="mailto:hello@evoseed.ai">hello@evoseed.ai</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <img src="assets/img/favicon.svg" alt="" width="28" height="28" />
+        <span class="brand-text">EvoSeed <b>AI</b></span>
+        <span class="brand-zh">智衍万物</span>
+      </div>
+      <nav class="footer-links">
+        <a href="#technology" data-i18n="foot.tech">Technology</a>
+        <a href="#research" data-i18n="foot.research">Research</a>
+        <a href="#products" data-i18n="foot.products">Products</a>
+        <a href="#contact" data-i18n="foot.contact">Contact</a>
+      </nav>
+      <p class="copy">© <span id="year">2026</span> EvoSeed AI · <span data-i18n="foot.rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
