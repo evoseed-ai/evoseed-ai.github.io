@@ -115,26 +115,11 @@ html[lang="zh-CN"] .section-head h2 { letter-spacing: 0; line-height: 1.25; }
 .sub { color: var(--muted); font-size: 17.5px; }
 
 /* Vision */
-.compare { display: grid; grid-template-columns: 1fr 1.25fr; gap: 22px; }
-.compare-card { padding: 34px; border-radius: var(--radius); border: 1px solid var(--panel-b); background: var(--panel); }
-.compare-card.hl { background: linear-gradient(160deg, rgba(94, 234, 212, .09), rgba(129, 140, 248, .09) 60%, rgba(192, 132, 252, .06)); border-color: rgba(129, 140, 248, .35); }
-.compare-card.muted { opacity: .85; }
-.tag { display: inline-block; font: 500 12px "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 6px; background: rgba(255, 255, 255, .06); color: var(--muted); }
-.hl .tag { background: rgba(94, 234, 212, .12); color: var(--teal); }
-.compare-card h3 { font-size: 24px; line-height: 1.25; margin: 16px 0 12px; letter-spacing: -.01em; }
-.compare-card h3 em { font-style: normal; color: var(--teal); }
-.q { font-style: italic; color: var(--muted); margin-bottom: 20px; }
-.flow-mini { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-.flow-mini span { padding: 8px 14px; border-radius: 10px; background: rgba(255, 255, 255, .05); border: 1px solid var(--panel-b); font-size: 14px; font-weight: 500; }
-.hl .flow-mini span:last-child { border-color: rgba(94, 234, 212, .4); }
-.flow-mini i { font-style: normal; color: var(--dim); }
-.compare-card > p:last-child { color: var(--dim); font-size: 14.5px; }
-.checks li { position: relative; padding-left: 28px; margin-top: 10px; color: var(--text); font-size: 15px; }
-.checks li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--teal); font-weight: 700; }
-.milestones { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
-.ms { padding: 26px 30px; border-left: 3px solid; border-image: var(--grad) 1; background: var(--panel); }
-.ms-k { font: 500 12px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .1em; color: var(--indigo); }
-.ms p { margin-top: 8px; font-size: 16px; }
+.vision { text-align: center; padding: 140px 0; background: radial-gradient(700px 360px at 50% 40%, rgba(94, 234, 212, .08), transparent 70%); }
+.vision-inner { max-width: 900px; }
+.vision h2 { font-size: clamp(34px, 5vw, 64px); line-height: 1.1; letter-spacing: -.03em; font-weight: 800; margin: 16px 0 26px; }
+html[lang="zh-CN"] .vision h2 { letter-spacing: 0; line-height: 1.3; }
+.vision-text { font-size: clamp(18px, 1.9vw, 23px); color: var(--muted); max-width: 760px; margin: 0 auto; }
 
 /* Technology pipeline */
 .pipeline { display: grid; grid-template-columns: 1fr 40px 1.3fr 40px 1.2fr 40px 1fr; align-items: center; gap: 0; }
@@ -274,7 +259,7 @@ html[lang="zh-CN"] .cta h2 { letter-spacing: 0; line-height: 1.3; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .stat:nth-child(2) { border-right: 0; }
   .stat:nth-child(-n+2) { border-bottom: 1px solid var(--panel-b); }
-  .compare, .milestones, .products, .engage-grid { grid-template-columns: 1fr; }
+  .products, .engage-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .section { padding: 84px 0; }
