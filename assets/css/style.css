@@ -9,7 +9,7 @@
   --teal: #5eead4;
   --indigo: #818cf8;
   --violet: #c084fc;
-  --grad: linear-gradient(100deg, #5eead4 0%, #818cf8 55%, #c084fc 100%);
+  --grad: linear-gradient(100deg, #22b8ff 0%, #4f6bff 50%, #b14dff 100%);
   --radius: 18px;
   --maxw: 1180px;
   --font: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
